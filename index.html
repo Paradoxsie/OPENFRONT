@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OpenFront World Command</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <div class="panel">
+        <h1>OpenFront World Command</h1>
+        <p>Conquer a world-style front map with land, sea, and air warfare.</p>
+      </div>
+      <div class="panel resources">
+        <div><span>Gold</span><strong id="goldValue">0</strong></div>
+        <div><span>Income</span><strong id="incomeValue">0/s</strong></div>
+        <div><span>Owned Sectors</span><strong id="sectorValue">0</strong></div>
+        <div><span>Enemy Sectors</span><strong id="enemySectorValue">0</strong></div>
+      </div>
+      <div class="panel actions">
+        <h2>Deploy Mode</h2>
+        <div class="button-grid">
+          <button data-action="attack" class="active">Attack</button>
+          <button data-action="fort">Land Fort (+hp)</button>
+          <button data-action="bunker">Bunker (+dmg)</button>
+          <button data-action="radar">Radar (anti-air)</button>
+          <button data-action="harbor">Harbor Turret</button>
+          <button data-action="mines">Sea Mines</button>
+          <button data-action="battery">Coastal Battery</button>
+          <button data-action="plane">Fighter Plane</button>
+          <button data-action="drop">Paratrooper Drop</button>
+        </div>
+        <p id="actionInfo">Select your territory then click a neighboring target to attack.</p>
+      </div>
+    </div>
+    <canvas id="gameCanvas"></canvas>
+    <script src="game.js" type="module"></script>
+  </body>
+</html>
